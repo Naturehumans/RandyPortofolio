@@ -3,8 +3,8 @@ import { m } from 'framer-motion'
 import { ArrowUpRight, Download, Mail, MapPin, Send } from 'lucide-react'
 import { contact, site, socials } from '../data/content'
 import useReducedMotion from '../hooks/useReducedMotion'
-import { safeUrl, externalProps } from '../utils/safeUrl'
-import { sanitizeText, isEmail } from '../utils/sanitize'
+import { safeUrl, externalProps } from '../security/safeUrl'
+import { sanitizeText, isEmail } from '../security/sanitize'
 import { revealVariants, onceViewport } from './reveal'
 
 const COOLDOWN_MS = 30000 // throttle: satu kirim per 30 detik

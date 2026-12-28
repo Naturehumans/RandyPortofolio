@@ -143,7 +143,7 @@ function TreeIllustration({ active, onSelect }) {
             <p className="font-display text-lg font-semibold text-[var(--c-forest-terracotta)]">
               {skills[active].name} · {skills[active].level}%
             </p>
-            <p className="mt-0.5 text-xs text-[var(--c-muted-on-forest)]">
+            <p className="mt-0.5 text-sm text-[var(--c-muted-on-forest)]">
               {skills[active].note}
             </p>
           </div>
@@ -152,7 +152,7 @@ function TreeIllustration({ active, onSelect }) {
             <p className="font-display text-base font-semibold text-[var(--c-on-forest)]">
               Satu Batang, Enam Dahan Keahlian
             </p>
-            <p className="mt-0.5 text-xs text-[var(--c-muted-on-forest)]">
+            <p className="mt-0.5 text-sm text-[var(--c-muted-on-forest)]">
               Akar yang kokoh menumbuhkan solusi nyata
             </p>
           </div>
@@ -220,7 +220,7 @@ export default function Skills() {
                           {skill.level}%
                         </span>
                       </div>
-                      <span className="mt-0.5 block text-xs text-[var(--c-muted-on-forest)]">
+                      <span className="mt-0.5 block text-sm text-[var(--c-muted-on-forest)]">
                         {skill.note}
                       </span>
                     </button>

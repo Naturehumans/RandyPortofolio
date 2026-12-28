@@ -1,7 +1,7 @@
 import { m } from 'framer-motion'
 import { site, footer, navLinks, socials } from '../data/content'
 import useReducedMotion from '../hooks/useReducedMotion'
-import { safeUrl, externalProps } from '../utils/safeUrl'
+import { safeUrl, externalProps } from '../security/safeUrl'
 import { revealVariants, onceViewport } from './reveal'
 
 /* Dua lapis siluet tajuk hutan, digambar dari motif kanopi halaman ini */

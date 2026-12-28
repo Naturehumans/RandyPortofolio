@@ -51,12 +51,12 @@ function Entry({ entry, index, item, isLast, lastLiRef }) {
         aria-hidden="true"
         className={`timeline-dot z-10 absolute top-2.5 h-5 w-5 blob-a left-4 -translate-x-1/2 md:top-3.5 ${
           isRight ? 'md:left-0 md:-translate-x-1/2' : 'md:left-auto md:right-0 md:translate-x-1/2'
-        } ${isNext ? '!bg-accent shadow-sm ring-4 ring-sunken' : 'bg-leaf shadow-sm ring-4 ring-sunken'}`}
+        } ${isNext ? '!bg-accent ring-4 ring-sunken' : 'bg-leaf ring-4 ring-sunken'}`}
       />
 
       {isNext ? (
-        <div className="rounded-2xl border border-leaf/30 bg-raised p-7 shadow-float transition-shadow hover:shadow-lg">
-          <div className="inline-flex items-center gap-1.5 rounded-full bg-leaf/15 px-3 py-1 text-xs font-semibold text-leaf">
+        <div className="rounded-2xl bg-raised p-7">
+          <div className="inline-flex items-center gap-1.5 rounded-full bg-leaf/15 px-3 py-1 text-sm font-semibold text-leaf">
             <Sparkles size={14} aria-hidden="true" />
             <span>Tunas Baru · Next Opportunity</span>
           </div>

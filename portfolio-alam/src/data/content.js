@@ -1,6 +1,7 @@
 /**
  * ============================================================
  * SUMBER TUNGGAL KONTEN — ubah semua teks di sini, bukan di UI.
+ * Data proyek tinggal terpisah di src/data/projects.js.
  * Profil: Randy Frederick Leonardy — Software Engineer & AI/IoT Developer
  * Bahasa: Nuansa profesional-organik, berakar dari pemahaman mendalam.
  * ============================================================
@@ -36,6 +37,12 @@ export const hero = {
     width: 1600,
     height: 1200,
   },
+  portrait: {
+    src: '/images/about/profile.webp',
+    alt: 'Potret Randy Frederick Leonardy',
+    width: 520,
+    height: 650,
+  },
 }
 
 export const about = {
@@ -66,89 +73,6 @@ export const about = {
     height: 650,
   },
 }
-
-export const projects = [
-  {
-    id: 'container-tracking-rtk-ocr',
-    title: 'Sistem Pelacakan Kontainer Cerdas (GNSS-RTK & ISO 6346 OCR)',
-    year: '2026',
-    role: 'AI & IoT Developer',
-    category: 'IoT · Computer Vision · Edge AI',
-    description:
-      'Sistem pelacakan kontainer real-time pada depot logistik maritim terkemuka menggunakan u-blox ZED-F9P GNSS-RTK (akurasi tingkat sentimeter), transmisi XBee, dan matriks rotasi 2D UTM. Terintegrasi modul OCR berbasis OpenCV & EasyOCR untuk ekstraksi serial ISO 6346 serta sinkronisasi edge offline-first (SQLite & FastAPI) guna memangkas pencatatan manual dan pemborosan BBM alat berat.',
-    image: {
-      src: '/images/projects/project-1.webp',
-      alt: 'Sistem pelacakan kontainer GNSS-RTK dan OCR depot logistik maritim',
-      width: 800,
-      height: 620,
-    },
-    url: 'https://github.com/Naturehumans',
-  },
-  {
-    id: 'spatial-asset-dashboard',
-    title: 'Dashboard Tata Letak Spasial & Denah Fasilitas Interaktif',
-    year: '2026',
-    role: 'Full-Stack Developer',
-    category: 'Full-Stack · Interactive Canvas · GIS',
-    description:
-      'Dashboard web full-stack untuk digitalisasi denah fasilitas korporat dan inventaris gudang logistik maritim terkemuka. Mengimplementasikan algoritma Ray-Casting (point-in-polygon) pada canvas interaktif React-Konva untuk deteksi poligon ruangan otomatis dan penataan aset drag-and-drop, didukung backend asinkron FastAPI, PostgreSQL, container Docker, serta sistem RBAC & audit trail.',
-    image: {
-      src: '/images/projects/project-2.webp',
-      alt: 'Dashboard denah interaktif fasilitas dan pergudangan korporat',
-      width: 800,
-      height: 620,
-    },
-    url: 'https://github.com/Naturehumans',
-  },
-  {
-    id: 'simplicity-video-ai',
-    title: 'Simplicity — AI Video Interaction Platform',
-    year: '2025',
-    role: 'Frontend & AI Developer',
-    category: 'AI Application · Video Interaction',
-    description:
-      'Platform antarmuka interaksi video bertenaga kecerdasan buatan dengan hierarki informasi intuitif, tata letak minimalis, dan alur kerja sederhana yang mengutamakan kenyamanan pengguna serta aksesibilitas tinggi.',
-    image: {
-      src: '/images/projects/project-3.webp',
-      alt: 'Antarmuka aplikasi interaksi video AI Simplicity',
-      width: 800,
-      height: 620,
-    },
-    url: 'https://github.com/Naturehumans',
-  },
-  {
-    id: 'gym-membership-system',
-    title: 'Sistem Manajemen Keanggotaan Gym',
-    year: '2024',
-    role: 'Full-Stack Mobile Developer',
-    category: 'Mobile App · Flutter & Firebase',
-    description:
-      'Aplikasi mobile berbasis Flutter dan Firebase untuk digitalisasi registrasi serta manajemen keanggotaan pusat kebugaran secara menyeluruh. Menghubungkan sudut pandang admin gym dan member dengan sinkronisasi data real-time, Firebase Auth, dan basis data Firestore yang aman.',
-    image: {
-      src: '/images/projects/project-4.webp',
-      alt: 'Aplikasi mobile manajemen keanggotaan gym berbasis Flutter dan Firebase',
-      width: 800,
-      height: 620,
-    },
-    url: 'https://github.com/Naturehumans',
-  },
-  {
-    id: 'sentiment-analysis-nlp',
-    title: 'Klasifikasi Sentimen Opini Publik (NLP)',
-    year: '2024',
-    role: 'Machine Learning Developer',
-    category: 'Natural Language Processing · Machine Learning',
-    description:
-      'Model klasifikasi Natural Language Processing (NLP) berbasis Logistic Regression untuk mengelompokkan sentimen komentar publik (positif, netral, negatif) pada dataset skala besar melalui pembersihan data terstruktur dan rekayasa fitur linguistik presisi tinggi.',
-    image: {
-      src: '/images/projects/project-5.webp',
-      alt: 'Model klasifikasi sentimen teks NLP',
-      width: 800,
-      height: 620,
-    },
-    url: 'https://github.com/Naturehumans',
-  },
-]
 
 export const timeline = [
   {

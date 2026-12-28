@@ -189,11 +189,11 @@
   }
   .btn-solid {
     background: var(--c-accent);
-    color: #fff6ec;
+    color: var(--c-on-accent);
   }
   .btn-solid:hover {
-    background: var(--c-accent-soft);
-    color: #fff6ec;
+    background: var(--c-accent-hover);
+    color: var(--c-on-accent);
   }
   .btn-quiet {
     background: var(--c-sunken);

@@ -70,6 +70,67 @@ function Backdrop({ reduce, yFar, yMid }) {
   )
 }
 
+function HeroPortrait() {
+  return (
+    <div className="relative mx-auto w-48 sm:w-60 lg:mx-0 lg:ml-auto lg:w-64 xl:w-72">
+      <div aria-hidden="true" className="portrait-halo blob-b absolute -inset-4 bg-leaf opacity-25" />
+      <m.div
+        variants={rise}
+        initial="hidden"
+        animate="show"
+        custom={3}
+        className="slot slot-portrait blob-a relative aspect-[4/5] w-full rotate-2"
+      >
+        <SmartImage
+          src={hero.portrait.src}
+          alt={hero.portrait.alt}
+          width={hero.portrait.width}
+          height={hero.portrait.height}
+        />
+      </m.div>
+    </div>
+  )
+}
+
+function HeroCopy() {
+  return (
+    <div>
+      <m.h1
+        variants={rise}
+        initial="hidden"
+        animate="show"
+        custom={0}
+        className="max-w-3xl text-[length:var(--text-hero)] font-semibold"
+      >
+        {hero.title}
+      </m.h1>
+      <m.p
+        variants={rise}
+        initial="hidden"
+        animate="show"
+        custom={1}
+        className="mt-7 max-w-xl text-lg leading-relaxed text-ink"
+      >
+        {hero.statement}
+      </m.p>
+      <m.div
+        variants={rise}
+        initial="hidden"
+        animate="show"
+        custom={2}
+        className="mt-10 flex flex-wrap gap-4"
+      >
+        <a href={hero.primaryCta.href} className="btn btn-solid">
+          {hero.primaryCta.label}
+        </a>
+        <a href={hero.secondaryCta.href} className="btn btn-quiet">
+          {hero.secondaryCta.label}
+        </a>
+      </m.div>
+    </div>
+  )
+}
+
 export default function Hero() {
   const ref = useRef(null)
   const reduce = useReducedMotion()
@@ -91,39 +152,11 @@ export default function Hero() {
       <Backdrop reduce={reduce} yFar={yFar} yMid={yMid} />
 
       <m.div style={{ y: yText }} className="relative z-10 w-full">
-        <div className="wrap pb-28 pt-36 sm:pb-36">
-          <m.h1
-            variants={rise}
-            initial="hidden"
-            animate="show"
-            custom={0}
-            className="max-w-3xl text-[length:var(--text-hero)] font-semibold"
-          >
-            {hero.title}
-          </m.h1>
-          <m.p
-            variants={rise}
-            initial="hidden"
-            animate="show"
-            custom={1}
-            className="mt-7 max-w-xl text-lg leading-relaxed text-ink"
-          >
-            {hero.statement}
-          </m.p>
-          <m.div
-            variants={rise}
-            initial="hidden"
-            animate="show"
-            custom={2}
-            className="mt-10 flex flex-wrap gap-4"
-          >
-            <a href={hero.primaryCta.href} className="btn btn-solid">
-              {hero.primaryCta.label}
-            </a>
-            <a href={hero.secondaryCta.href} className="btn btn-quiet">
-              {hero.secondaryCta.label}
-            </a>
-          </m.div>
+        <div className="wrap pb-28 pt-28 sm:pb-32 sm:pt-32">
+          <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_16rem] lg:gap-10 xl:grid-cols-[minmax(0,1fr)_18rem]">
+            <HeroCopy />
+            <HeroPortrait />
+          </div>
         </div>
       </m.div>
 
