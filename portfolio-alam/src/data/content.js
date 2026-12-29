@@ -16,6 +16,9 @@ export const site = {
   tagline: 'Menghubungkan kecerdasan buatan, visi komputer, IoT, dan arsitektur web modern untuk memecahkan tantangan operasional nyata.',
 }
 
+/** Tautan tulis email lewat Gmail (buka di tab baru, tanpa perlu aplikasi mail). */
+export const gmailCompose = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(site.email)}`
+
 export const navLinks = [
   { label: 'Tentang', href: '#tentang' },
   { label: 'Proyek', href: '#proyek' },
@@ -201,14 +204,12 @@ export const gallery = [
 export const socials = [
   { label: 'GitHub', url: 'https://github.com/Naturehumans' },
   { label: 'LinkedIn', url: 'https://www.linkedin.com/in/randyfrederickleonardy' },
-  { label: 'Email', url: 'mailto:randy021104@gmail.com' },
+  { label: 'Email', url: gmailCompose },
 ]
 
 export const contact = {
-  heading: 'Mari diskusikan solusi yang berakar dari masalah nyata.',
   blurb:
-    'Terbuka untuk peluang kolaborasi dalam rekayasa perangkat lunak, sistem AI, visi komputer, IoT terdistribusi, atau proyek teknologi lainnya. Silakan tinggalkan pesan atau hubungi langsung.',
-  honeypotName: 'website',
+    'Terbuka untuk peluang kolaborasi dalam rekayasa perangkat lunak, sistem AI, visi komputer, IoT terdistribusi, atau proyek teknologi lainnya. Silakan tulis email langsung lewat Gmail.',
 }
 
 export const footer = {

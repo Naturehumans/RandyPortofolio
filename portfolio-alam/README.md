@@ -30,7 +30,7 @@ npm run audit   # audit keamanan dependency
 | --- | --- |
 | Semua teks, proyek, keahlian, timeline, galeri, sosial | `src/data/content.js` (cari komentar `TODO: GANTI`) |
 | Warna, radius, bayangan (design tokens) | `src/styles/tokens.css` |
-| Endpoint form kontak | `.env` (salin dari `.env.example`) — variabel `VITE_CONTACT_ENDPOINT` |
+| Tautan email (Gmail compose) | `gmailCompose` di `src/data/content.js` |
 | Endapan deployment header keamanan | `vercel.json` (Vercel) / `public/_headers` (Netlify) |
 
 ### Gambar (semua `.webp`)
@@ -68,9 +68,10 @@ Taruh berkas di `public/cv/nama-cv.pdf`, lalu sesuaikan `site.cvPath` di
 - [x] Tidak ada `dangerouslySetInnerHTML`, `eval`, atau `innerHTML` di kode.
 - [x] Semua tautan eksternal memakai `target="_blank" rel="noopener noreferrer"`.
 - [x] URL dari data divalidasi `safeUrl()`: hanya `https:`, `mailto:`, path relatif.
-- [x] Form kontak: sanitasi + validasi klien (batas panjang, format email,
-      strip tag), honeypot anti-bot, throttle 30 detik. **Validasi klien tidak
-      cukup — wajib validasi ulang di server.**
+- [x] Tombol email membuka Gmail compose di tab baru (`target="_blank"` +
+      `rel="noopener noreferrer"`); form kontak dihapus sehingga tidak ada input
+      pengguna yang dikirim ke server. Berkas `api/contact.js` dan
+      `src/security/sanitize.js` tidak lagi dipakai UI.
 - [x] Tidak ada API key/secret di kode; `.env` di `.gitignore`, `.env.example`
       tersedia. Ingat: variabel `VITE_` terekspos ke publik.
 - [x] CSP + header keamanan (nosniff, Referrer-Policy, X-Frame-Options DENY,
