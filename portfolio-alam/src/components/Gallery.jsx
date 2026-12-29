@@ -9,6 +9,11 @@ import SmartImage from './SmartImage'
 const ASPECTS = ['aspect-[4/5]', 'aspect-square', 'aspect-[3/4]', 'aspect-[4/3]', 'aspect-[5/6]', 'aspect-[7/6]']
 const TILTS = ['-rotate-[0.7deg]', 'rotate-[0.5deg]', '-rotate-[0.4deg]', 'rotate-[0.8deg]', '-rotate-[0.6deg]', 'rotate-[0.4deg]']
 
+function itemClass(item, index) {
+  const aspect = item.aspect ?? ASPECTS[index % ASPECTS.length]
+  return `slot ${item.fit ? 'slot-fit' : ''} ${aspect}`
+}
+
 function GalleryItem({ item, index, variants, media }) {
   return (
     <m.figure
@@ -17,7 +22,8 @@ function GalleryItem({ item, index, variants, media }) {
     >
       <ParallaxBox
         variants={media}
-        className={`slot ${ASPECTS[index % ASPECTS.length]}`}
+        amount={item.fit ? 0 : 20}
+        className={itemClass(item, index)}
         overlay={
           <figcaption className="absolute inset-x-0 bottom-0 bg-[var(--c-scrim)] px-4 py-3 text-sm text-[var(--c-on-forest)]">
             {item.caption}
@@ -59,7 +65,7 @@ export default function Gallery() {
           viewport={onceViewport}
           className="mt-4 max-w-xl text-lg text-muted"
         >
-          Potongan proses: catatan riset, eksperimen, dan sesi malam, bukan foto hasil akhir saja.
+          Potongan proses riset dan eksperimen: uji poligon, tangkapan layar aplikasi, dan grafik evaluasi model, bukan hanya hasil akhir.
         </m.p>
 
         <m.div

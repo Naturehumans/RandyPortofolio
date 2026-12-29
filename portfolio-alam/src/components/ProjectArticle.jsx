@@ -22,7 +22,7 @@ function ProjectText({ project, flipped }) {
 }
 
 function mediaClass(image, index, hasHalf, aspect) {
-  const base = `group slot paper ${aspect}`
+  const base = `group slot slot-fit paper ${aspect}`
   if (hasHalf) return `${base} ${image.half ? '' : 'sm:col-span-2'}`
   return `${base} ${index > 0 ? 'sm:ml-auto sm:w-[86%]' : ''}`
 }
@@ -40,6 +40,7 @@ function ProjectMedia({ project, flipped, media }) {
           <ParallaxBox
             key={image.src}
             variants={media}
+            amount={0}
             className={mediaClass(image, index, hasHalf, project.aspect)}
           >
             <SmartImage

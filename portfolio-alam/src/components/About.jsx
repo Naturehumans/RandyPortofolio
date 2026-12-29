@@ -33,7 +33,7 @@ export default function About() {
   const cvHref = safeUrl(site.cvPath)
 
   return (
-    <section id="tentang" aria-labelledby="tentang-judul" className="py-28 md:py-36">
+    <section id="tentang" aria-labelledby="tentang-judul" className="overflow-x-clip py-28 md:py-36">
       <div className="wrap">
         <m.div
           variants={container}

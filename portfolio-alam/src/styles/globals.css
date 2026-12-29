@@ -127,12 +127,21 @@
     transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
   }
   /* Lapisan bergerak parallax: lebih tinggi dari slot agar tak ada celah */
+  /* Lapisan bergerak parallax lebih tinggi dari slot agar tak ada celah */
   .parallax-inner {
     position: absolute;
     left: 0;
     right: 0;
     top: -10%;
     bottom: -10%;
+  }
+  /* Slot dokumen/tangkapan layar: tampilkan gambar utuh tanpa potong */
+  .slot-fit .parallax-inner {
+    top: 0;
+    bottom: 0;
+  }
+  .slot-fit img {
+    object-fit: contain;
   }
   .slot-dark {
     background: var(--c-forest);
